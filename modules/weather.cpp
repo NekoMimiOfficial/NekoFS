@@ -3,9 +3,10 @@
 #include <string>
 #include <algorithm>
 
-std::string demo = "Weather stub\nThis module is still in development.\n";
-
 class WeatherFile : public VirtualFile {
+private:
+    std::string demo = "Weather stub\nThis module is still in development.\n";
+
 public:
     int getattr(struct stat* stbuf) override {
         std::string data = demo;
