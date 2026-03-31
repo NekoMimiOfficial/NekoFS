@@ -9,7 +9,7 @@ NekoFS is installed directly from Neko's deb repo
 wget -O- https://nekomimi.tilde.team/nekomimiofficial.gpg.key | sudo gpg --dearmor -o /usr/share/keyrings/nekomimiofficial-archive-keyring.gpg
 echo "deb [signed-by=/usr/share/keyrings/nekomimiofficial-archive-keyring.gpg] https://nekomimi.tilde.team/ stable main" | sudo tee /etc/apt/sources.list.d/nekomimiofficial.list
 sudo apt update
-sudo apt install idss-tools
+sudo apt install nekofs
 ```
 
 # Building  
