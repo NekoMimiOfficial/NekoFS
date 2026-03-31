@@ -19,6 +19,7 @@ NekoFS uses cmake and a couple of minimal c++ libraries:
     - `libcurlpp-dev`  
     - `libfuse3-dev`  
     - `nlohmann-json3-dev`  
+    - `pkg-config`  
 2. Run the following build commands:  
 ```sh
 mkdir build

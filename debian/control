@@ -1,0 +1,10 @@
+Package: nekofs
+Version: 1.0.0
+Architecture: amd64
+Installed-Size: 40
+Maintainer: NekoMimiOfficial <nekomimi@tilde.team>
+Section: utils
+Priority: optional
+Depends: fuse3, libcurlpp0t64, libcurl4t64
+Homepage: http://nekomimi.tilde.team
+Description: A FUSE virtual filesystem with many useful automations

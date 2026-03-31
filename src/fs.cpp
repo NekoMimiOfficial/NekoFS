@@ -1,6 +1,5 @@
 #include "fs.hpp"
 #include "registry.hpp"
-#include "modules.hpp"
 #include <cstring>
 
 static int op_getattr(const char* path, struct stat* stbuf, struct fuse_file_info*) {
